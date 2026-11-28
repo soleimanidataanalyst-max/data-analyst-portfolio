@@ -24,4 +24,4 @@ A Power BI project analyzing transactional data from an online retail business.
 - [Dashboard PDF](Online_Retail_Sales_Analysis.pdf)
 - [Project Description](Project_Description.pdf)
 
-![Online Retail Sales Dashboard](Dashboard.png)
+![Online Retail Sales Dashboard](Dashboard.png.png)
