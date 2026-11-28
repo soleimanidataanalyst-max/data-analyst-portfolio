@@ -25,3 +25,5 @@ A Power BI project analyzing transactional data from an online retail business.
 - [Project Description](Project_Description.pdf)
 
 ![Online Retail Sales Dashboard](dashboard.png.png)
+## contact
+Email:soleimanidatanalyst@gmail.com 
