@@ -1,2 +1,28 @@
-# data-analyst-portfolio
-My data analytics and power BI portfolio
+
+
+
+# Data Analyst Portfolio
+
+Welcome to my Data Analyst portfolio.
+
+## Projects
+
+### Online Retail Sales Analysis
+
+A Power BI project analyzing transactional data from an online retail business.
+
+**Tools:** Power BI, Power Query, DAX
+
+**Key Analysis:**
+- Revenue and sales performance
+- Product and country analysis
+- Customer activity
+- Monthly sales trends
+- Orders and cancellations
+
+**Project Files:**
+- [Dashboard PDF](Online_Retail_Sales_Analysis.pdf)
+- [Project Description](Project_Description.pdf)
+
+
+بعد از جایگزین‌کردن متن، فعلاً چیزی را Commit نکن؛ بگو انجام شد.
