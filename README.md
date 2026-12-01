@@ -27,3 +27,8 @@ A Power BI project analyzing transactional data from an online retail business.
 ![Online Retail Sales Dashboard](dashboard.png.png)
 ## contact
 Email:soleimanidatanalyst@gmail.com 
+## SQL Projects
+### Retail Sales Analysis with SQL
+A retail sales analysis project using SQLite and SQL.
+
+[View SQL Project](https://github.com/soleimanidataanalyst-max/retail-sales-sql-analysis)
