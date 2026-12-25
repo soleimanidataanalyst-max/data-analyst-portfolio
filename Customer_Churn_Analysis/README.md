@@ -24,6 +24,9 @@ The dashboard includes:
 - Churn by Contract
 - Churn by Internet Service
 - Churn by Payment Method
+- ## Dashboard Preview
+
+![Customer Churn Dashboard](Customer_Churn_Dashboard.png)
 - Churn by Tenure
 - Interactive slicers for filtering customer data
 
